@@ -3,12 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yuszko & Co. | Perfumes Árabes</title>
+<title>Yuszko_Co.perfumes | Perfumes Árabes Originales</title>
+<meta name="description" content="Yuszko_Co.perfumes ofrece perfumes árabes originales en Argentina. Descubrí Lattafa, Rasasi, Afnan y Armaf con atención boutique, envío seguro y contacto directo por WhatsApp.">
+<meta property="og:title" content="Yuszko_Co.perfumes | Perfumes Árabes Originales">
+<meta property="og:description" content="Perfumes árabes originales en Argentina. Lattafa, Rasasi, Afnan, Armaf y más, con estilo boutique premium.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=1200&q=80">
 
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-
 *{
 margin:0;
 padding:0;
@@ -18,32 +22,42 @@ font-family:'Poppins',sans-serif;
 
 body{
 background:#0f0f0f;
-color:white;
+color:#f5f5f5;
+line-height:1.6;
 }
 
-header{
-background:linear-gradient(to right,#000,#1a1a1a);
-padding:20px 8%;
+a{color:inherit; text-decoration:none;}
+
+.header{
+position:sticky;
+top:0;
+background:rgba(15,15,15,0.95);
+backdrop-filter:blur(12px);
+padding:18px 8%;
 display:flex;
 justify-content:space-between;
 align-items:center;
-position:sticky;
-top:0;
 z-index:1000;
+border-bottom:1px solid rgba(201,164,93,0.12);
 }
 
-.logo{
+.brand-name{
 font-size:28px;
-font-weight:700;
+font-weight:800;
+letter-spacing:0.08em;
 color:#c9a45d;
 }
 
+nav{
+display:flex;
+gap:24px;
+}
+
 nav a{
-color:white;
-text-decoration:none;
-margin-left:25px;
-font-weight:500;
-transition:.3s;
+font-size:0.95rem;
+font-weight:600;
+color:#f5f5f5;
+transition:.25s;
 }
 
 nav a:hover{
@@ -51,279 +65,730 @@ color:#c9a45d;
 }
 
 .hero{
-height:90vh;
-display:flex;
-justify-content:center;
+min-height:90vh;
+padding:60px 8%;
+display:grid;
+grid-template-columns:1.2fr 1fr;
+gap:40px;
 align-items:center;
-text-align:center;
-padding:20px;
 background:
-linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
-url('https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1400&q=80');
+linear-gradient(180deg, rgba(15,15,15,0.98) 0%, rgba(15,15,15,0.94) 40%, rgba(15,15,15,0.95) 100%),
+url('https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1400&q=80');
 background-size:cover;
 background-position:center;
 }
 
-.hero-content h1{
-font-size:60px;
-color:#c9a45d;
+.hero-copy{
+max-width:620px;
 }
 
-.hero-content p{
-font-size:22px;
-margin-top:15px;
+.hero-copy h1{
+font-size:4rem;
+line-height:1.05;
+color:#fff;
+margin-bottom:20px;
+}
+
+.hero-copy p{
+font-size:1.1rem;
+color:#ddd;
 margin-bottom:30px;
+max-width:520px;
+}
+
+.hero-copy .tagline{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+letter-spacing:.2em;
+background:rgba(201,164,93,0.12);
+color:#c9a45d;
+padding:8px 18px;
+border-radius:999px;
+font-size:.85rem;
+font-weight:700;
+margin-bottom:24px;
+}
+
+.hero-copy .hero-subtitle{
+font-size:1rem;
+color:#f2f2f2;
+margin-bottom:35px;
+}
+
+.hero-copy .hero-actions{
+display:flex;
+gap:18px;
+flex-wrap:wrap;
 }
 
 .btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
 background:#c9a45d;
-color:black;
-padding:15px 30px;
+color:#111;
+padding:16px 34px;
 border:none;
-border-radius:30px;
+border-radius:999px;
 font-weight:700;
+letter-spacing:.05em;
 cursor:pointer;
-text-decoration:none;
+transition:.25s;
+box-shadow:0 16px 35px rgba(201,164,93,0.18);
+}
+
+.btn:hover{
+transform:translateY(-2px);
+box-shadow:0 20px 40px rgba(201,164,93,0.3);
+}
+
+.hero-gallery{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+}
+
+.hero-card{
+background:rgba(20,20,20,0.85);
+border:1px solid rgba(201,164,93,0.16);
+border-radius:30px;
+overflow:hidden;
+box-shadow:0 24px 45px rgba(0,0,0,0.35);
+}
+
+.hero-card img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.hero-card p{
+padding:22px;
+font-weight:700;
+color:#fff;
 }
 
 .section-title{
 text-align:center;
-font-size:40px;
-margin:70px 0 40px;
+font-size:2.8rem;
+margin:70px 0 25px;
 color:#c9a45d;
+letter-spacing:.04em;
+}
+
+.section-intro{
+max-width:860px;
+margin:0 auto 40px;
+text-align:center;
+color:#ddd;
+font-size:1rem;
+line-height:1.8;
 }
 
 .products{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-gap:25px;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:24px;
 padding:0 8% 80px;
 }
 
 .card{
-background:#181818;
-border-radius:15px;
+background:#141414;
+border:1px solid rgba(201,164,93,0.18);
+border-radius:24px;
 overflow:hidden;
-transition:.3s;
+transition:.35s;
+box-shadow:0 0 15px rgba(0,0,0,.3);
+position:relative;
 }
 
 .card:hover{
 transform:translateY(-8px);
+border-color:#c9a45d;
+box-shadow:0 0 28px rgba(201,164,93,.38);
 }
 
 .card img{
 width:100%;
-height:280px;
+height:320px;
 object-fit:cover;
 }
 
 .card-content{
-padding:20px;
+padding:24px;
 }
 
 .card h3{
 margin-bottom:10px;
+font-size:1.2rem;
+color:#fff;
+}
+
+.card p{
+color:#d1d1d1;
+font-size:.96rem;
+margin-bottom:16px;
+min-height:46px;
 }
 
 .price{
-font-size:24px;
+font-size:1.3rem;
 color:#c9a45d;
-font-weight:700;
-margin:10px 0;
+font-weight:800;
+margin-bottom:18px;
 }
 
 .card button{
 width:100%;
-padding:12px;
-background:#c9a45d;
+padding:14px 18px;
+background:linear-gradient(135deg,#c9a45d,#f1d27d);
 border:none;
 font-weight:700;
 cursor:pointer;
-border-radius:8px;
+border-radius:999px;
+color:#111;
+transition:.2s;
+}
+
+.card button:hover{
+transform:translateY(-1px);
+}
+
+.badge{
+position:absolute;
+top:18px;
+left:18px;
+background:#c9a45d;
+color:#111;
+padding:7px 14px;
+border-radius:999px;
+font-size:.77rem;
+font-weight:700;
+letter-spacing:.05em;
+}
+
+.filters{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+justify-content:center;
+margin:30px 8% 10px;
+}
+
+.filter-btn{
+padding:12px 22px;
+border:1px solid rgba(201,164,93,0.22);
+background:transparent;
+color:#f5f5f5;
+border-radius:999px;
+cursor:pointer;
+font-weight:700;
+transition:.25s;
+}
+
+.filter-btn.active,
+.filter-btn:hover{
+background:rgba(201,164,93,0.14);
+color:#fff;
+border-color:#c9a45d;
+}
+
+.brand-panels{
+padding:0 8% 80px;
+}
+
+.brand-panel{
+display:none;
+margin-top:20px;
+}
+
+.brand-panel.active{
+display:block;
+}
+
+.brand-panel h3{
+color:#fff;
+font-size:1.5rem;
+margin-bottom:18px;
+}
+
+.product-list{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:14px;
+}
+
+.product-tag{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+padding:14px 16px;
+border-radius:14px;
+color:#e8e8e8;
+font-size:.95rem;
+}
+
+.about{
+padding:80px 8% 120px;
+text-align:center;
+}
+
+.about h2{
+font-size:2rem;
+margin-bottom:20px;
+color:#c9a45d;
+}
+
+.about p{
+max-width:780px;
+margin:0 auto;
+color:#ccc;
+font-size:1rem;
+line-height:1.9;
+}
+
+.footer{
+background:#090909;
+padding:28px 8%;
+text-align:center;
+color:#888;
+font-size:.95rem;
 }
 
 .cart{
 position:fixed;
-right:20px;
-bottom:20px;
-background:#25D366;
-padding:15px 25px;
-border-radius:40px;
+right:24px;
+bottom:24px;
+background:#111;
+border:1px solid rgba(201,164,93,0.3);
+border-radius:999px;
+padding:14px 20px;
 font-weight:700;
+color:#fff;
+box-shadow:0 20px 45px rgba(0,0,0,0.4);
 cursor:pointer;
+display:flex;
+align-items:center;
+gap:12px;
 }
 
-.about{
-padding:80px 10%;
-text-align:center;
-line-height:1.8;
+.cart span{
+background:#c9a45d;
+border-radius:999px;
+padding:4px 10px;
+font-size:.85rem;
+color:#111;
 }
 
-footer{
-background:#000;
-padding:30px;
-text-align:center;
+@media (max-width: 980px) {
+.hero{
+grid-template-columns:1fr;
+min-height:auto;
+}
+.hero-gallery{
+grid-template-columns:1fr 1fr;
+}
 }
 
+@media (max-width: 720px) {
+.hero{
+padding:40px 6%;
+}
+.hero-copy h1{
+font-size:2.8rem;
+}
+
+.hero-gallery{
+grid-template-columns:1fr;
+}
+
+.products{
+grid-template-columns:1fr;
+}
+
+.product-list{
+grid-template-columns:1fr;
+}
+}
 </style>
 </head>
 
 <body>
 
-<header>
-
-<div class="logo">
-Yuszko & Co.
-</div>
-
+<header class="header">
+<div class="brand-name">Yuszko_Co.perfumes</div>
 <nav>
-<a href="#">Inicio</a>
+<a href="#inicio">Inicio</a>
+<a href="#mas-vendidos">Más Vendidos</a>
 <a href="#catalogo">Catálogo</a>
 <a href="#nosotros">Nosotros</a>
 </nav>
-
 </header>
 
-<section class="hero">
-
-<div class="hero-content">
-
+<section class="hero" id="inicio">
+<div class="hero-copy">
+<div class="tagline">PERFUMERÍA PREMIUM</div>
 <h1>Perfumes Árabes Originales</h1>
-
-<p>
-Fragancias exclusivas con una duración extraordinaria y una presencia inolvidable.
-</p>
-
-<a href="#catalogo" class="btn">
-Ver Catálogo
-</a>
-
+<p class="hero-subtitle">Lattafa • Rasasi • Afnan • Armaf<br>Las fragancias más buscadas del mundo árabe.</p>
+<div class="hero-actions">
+<a class="btn" href="#catalogo">Ver Catálogo</a>
+<a class="btn" href="#mas-vendidos">Más Vendidos</a>
+</div>
 </div>
 
+<div class="hero-gallery">
+<div class="hero-card">
+<img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" alt="Rasasi Hawas">
+<p>Rasasi Hawas</p>
+</div>
+<div class="hero-card">
+<img src="https://images.unsplash.com/photo-1514672013389-f1df1a4a0f06?auto=format&fit=crop&w=900&q=80" alt="Lattafa Khamrah">
+<p>Lattafa Khamrah</p>
+</div>
+<div class="hero-card">
+<img src="https://images.unsplash.com/photo-1515542622106-78bda8ba0b8c?auto=format&fit=crop&w=900&q=80" alt="Afnan 9PM">
+<p>Afnan 9PM</p>
+</div>
+<div class="hero-card">
+<img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=80" alt="Lattafa Asad">
+<p>Lattafa Asad</p>
+</div>
+</div>
 </section>
 
-<h2 class="section-title" id="catalogo">
-Productos Destacados
-</h2>
-
-<section class="products">
-
+<section id="mas-vendidos">
+<h2 class="section-title">Más Vendidos</h2>
+<p class="section-intro">Descubrí nuestros perfumes más pedidos: selección boutique pensada para una experiencia premium, con envíos a Argentina y atención personalizada.</p>
+<div class="products">
 <div class="card">
-<img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80">
-<div class="card-content">
-<h3>Lattafa Khamrah</h3>
-<p>Una de las fragancias árabes más buscadas.</p>
-<div class="price">$Consultar</div>
-<button onclick="agregar('Lattafa Khamrah')">
-Agregar al carrito
-</button>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=900&q=80">
+<div class="badge">🔥 Más Vendido</div>
+<img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80" alt="Rasasi Hawas">
 <div class="card-content">
 <h3>Rasasi Hawas</h3>
-<p>Frescura, potencia y elegancia.</p>
+<p>Frescura embriagadora, ideal para quien busca presencia y sofisticación.</p>
 <div class="price">$Consultar</div>
-<button onclick="agregar('Rasasi Hawas')">
-Agregar al carrito
-</button>
+<button onclick="agregar('Rasasi Hawas')">Agregar al carrito</button>
 </div>
 </div>
-
 <div class="card">
-<img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=900&q=80">
+<div class="badge">🔥 Más Vendido</div>
+<img src="https://images.unsplash.com/photo-1514672013389-f1df1a4a0f06?auto=format&fit=crop&w=900&q=80" alt="Lattafa Khamrah">
+<div class="card-content">
+<h3>Lattafa Khamrah</h3>
+<p>Una fragancia icónica árabe, rica en notas orientales y almizcle.</p>
+<div class="price">$Consultar</div>
+<button onclick="agregar('Lattafa Khamrah')">Agregar al carrito</button>
+</div>
+</div>
+<div class="card">
+<div class="badge">🔥 Más Vendido</div>
+<img src="https://images.unsplash.com/photo-1515542622106-78bda8ba0b8c?auto=format&fit=crop&w=900&q=80" alt="Afnan 9PM Rebel">
 <div class="card-content">
 <h3>Afnan 9PM Rebel</h3>
-<p>Dulce, intenso y moderno.</p>
+<p>Moderno, dulce y nocturno: perfecto para quienes buscan una firma intensa.</p>
 <div class="price">$Consultar</div>
-<button onclick="agregar('Afnan 9PM Rebel')">
-Agregar al carrito
-</button>
+<button onclick="agregar('Afnan 9PM Rebel')">Agregar al carrito</button>
 </div>
 </div>
-
 <div class="card">
-<img src="https://images.unsplash.com/photo-1615634262417-4d89fb0b8d5d?auto=format&fit=crop&w=900&q=80">
+<div class="badge">🔥 Más Vendido</div>
+<img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=80" alt="Lattafa Asad">
 <div class="card-content">
-<h3>Club de Nuit Intense Man</h3>
-<p>El rey de los perfumes inspirados.</p>
+<h3>Lattafa Asad</h3>
+<p>Clásico, sofisticado y muy valorado por los amantes de los orientales.</p>
 <div class="price">$Consultar</div>
-<button onclick="agregar('Club de Nuit Intense Man')">
-Agregar al carrito
-</button>
+<button onclick="agregar('Lattafa Asad')">Agregar al carrito</button>
 </div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1615634262417-4d89fb0b8d5d?auto=format&fit=crop&w=900&q=80" alt="Club De Nuit Intense Man">
+<div class="card-content">
+<h3>Club De Nuit Intense Man</h3>
+<p>Una pieza obligada para quien busca elegancia masculina y carácter inconfundible.</p>
+<div class="price">$Consultar</div>
+<button onclick="agregar('Club De Nuit Intense Man')">Agregar al carrito</button>
+</div>
+</div>
+</div>
+</section>
+
+<section id="catalogo">
+<h2 class="section-title">Catálogo por Marca</h2>
+<div class="filters">
+<button class="filter-btn active" data-filter="all">TODOS</button>
+<button class="filter-btn" data-filter="lattafa">LATTAFA</button>
+<button class="filter-btn" data-filter="afnan">AFNAN</button>
+<button class="filter-btn" data-filter="rasasi">RASASI</button>
+<button class="filter-btn" data-filter="armaf">ARMAF</button>
+<button class="filter-btn" data-filter="alharamain">AL HARAMAIN</button>
+<button class="filter-btn" data-filter="bharara">BHARARA</button>
+<button class="filter-btn" data-filter="french-avenue">FRENCH AVENUE</button>
+<button class="filter-btn" data-filter="maison-alhambra">MAISON ALHAMBRA</button>
 </div>
 
+<div class="brand-panels">
+<section class="brand-panel active" data-brand="all">
+<h3>Todos los Productos</h3>
+<div class="product-list">
+<span class="product-tag">Mayar Pink</span>
+<span class="product-tag">Atlas</span>
+<span class="product-tag">Eclaire</span>
+<span class="product-tag">Eclaire Pistacho</span>
+<span class="product-tag">Hayaati Al Maleky Blue</span>
+<span class="product-tag">Hayaati Black</span>
+<span class="product-tag">Hayaati Gold</span>
+<span class="product-tag">The Kingdom</span>
+<span class="product-tag">The Kingdom Femme</span>
+<span class="product-tag">Teriaq</span>
+<span class="product-tag">Teriaq Intense</span>
+<span class="product-tag">Khamrah</span>
+<span class="product-tag">Khamrah Qahwa</span>
+<span class="product-tag">Khamrah Dukhan</span>
+<span class="product-tag">Qaed Al Fursan</span>
+<span class="product-tag">Qaed Al Fursan Blanco</span>
+<span class="product-tag">Qaed Al Fursan Negro</span>
+<span class="product-tag">Art Of Universe</span>
+<span class="product-tag">Vintage Radio</span>
+<span class="product-tag">Asad</span>
+<span class="product-tag">Asad Bourbon</span>
+<span class="product-tag">Yara Moi</span>
+<span class="product-tag">Yara Tous</span>
+<span class="product-tag">Yara Candy</span>
+<span class="product-tag">Yara Women</span>
+<span class="product-tag">Haya</span>
+<span class="product-tag">Badee Al Oud Amethyst</span>
+<span class="product-tag">Badee Al Oud Noble Blush</span>
+<span class="product-tag">Badee Al Oud Sublime</span>
+<span class="product-tag">Oud For Glory</span>
+<span class="product-tag">Honor And Glory</span>
+<span class="product-tag">Fakhar Black</span>
+<span class="product-tag">Fakhar Platin</span>
+<span class="product-tag">Fakhar Gold</span>
+<span class="product-tag">Opulent Musk</span>
+<span class="product-tag">Petra</span>
+<span class="product-tag">9PM Black</span>
+<span class="product-tag">9PM Night Out</span>
+<span class="product-tag">9PM Rebel</span>
+<span class="product-tag">9PM Elixir</span>
+<span class="product-tag">9AM Dive</span>
+<span class="product-tag">9AM Coral Pink</span>
+<span class="product-tag">Turathi Blue</span>
+<span class="product-tag">Hawas For Him</span>
+<span class="product-tag">Hawas Tropical</span>
+<span class="product-tag">Hawas Verde</span>
+<span class="product-tag">Hawas Black</span>
+<span class="product-tag">Hawas Elixir</span>
+<span class="product-tag">Club De Nuit Intense Man</span>
+<span class="product-tag">Club De Nuit Urban Man Elixir</span>
+<span class="product-tag">Club De Nuit Maleka</span>
+<span class="product-tag">Club De Nuit Untold</span>
+<span class="product-tag">Club De Nuit Women</span>
+<span class="product-tag">Odyssey Aqua</span>
+<span class="product-tag">Odyssey Homme Black</span>
+<span class="product-tag">Odyssey Homme White</span>
+<span class="product-tag">Odyssey Go Mango</span>
+<span class="product-tag">Odyssey Bahamas</span>
+<span class="product-tag">Odyssey Mega</span>
+<span class="product-tag">Odyssey Mandarín Sky</span>
+<span class="product-tag">Odyssey Candee</span>
+<span class="product-tag">Island Bliss</span>
+<span class="product-tag">Yun Yun</span>
+<span class="product-tag">Uniq Oud Forever</span>
+<span class="product-tag">Uniq Effects Of Uniq</span>
+<span class="product-tag">Dubai Night</span>
+<span class="product-tag">Amber Gold Edition</span>
+<span class="product-tag">Aqua Dubai</span>
+<span class="product-tag">King Masc Bharara King</span>
+<span class="product-tag">King Masc Bharara King Parfum</span>
+<span class="product-tag">Vulcan Feu</span>
+<span class="product-tag">Vulcan Bai</span>
+<span class="product-tag">Sceptre Malachite</span>
+<span class="product-tag">Salvo Intense</span>
+<span class="product-tag">Salvo EDP</span>
+<span class="product-tag">Salvo Elixir</span>
+<span class="product-tag">Leonie</span>
+<span class="product-tag">Philos Pura</span>
+<span class="product-tag">Jean Lowe Noir</span>
+</div>
+</section>
+<section class="brand-panel" data-brand="lattafa">
+<h3>LATTAFA</h3>
+<div class="product-list">
+<span class="product-tag">Mayar Pink</span>
+<span class="product-tag">Atlas</span>
+<span class="product-tag">Eclaire</span>
+<span class="product-tag">Eclaire Pistacho</span>
+<span class="product-tag">Hayaati Al Maleky Blue</span>
+<span class="product-tag">Hayaati Black</span>
+<span class="product-tag">Hayaati Gold</span>
+<span class="product-tag">The Kingdom</span>
+<span class="product-tag">The Kingdom Femme</span>
+<span class="product-tag">Teriaq</span>
+<span class="product-tag">Teriaq Intense</span>
+<span class="product-tag">Khamrah</span>
+<span class="product-tag">Khamrah Qahwa</span>
+<span class="product-tag">Khamrah Dukhan</span>
+<span class="product-tag">Qaed Al Fursan</span>
+<span class="product-tag">Qaed Al Fursan Blanco</span>
+<span class="product-tag">Qaed Al Fursan Negro</span>
+<span class="product-tag">Art Of Universe</span>
+<span class="product-tag">Vintage Radio</span>
+<span class="product-tag">Asad</span>
+<span class="product-tag">Asad Bourbon</span>
+<span class="product-tag">Yara Moi</span>
+<span class="product-tag">Yara Tous</span>
+<span class="product-tag">Yara Candy</span>
+<span class="product-tag">Yara Women</span>
+<span class="product-tag">Haya</span>
+<span class="product-tag">Badee Al Oud Amethyst</span>
+<span class="product-tag">Badee Al Oud Noble Blush</span>
+<span class="product-tag">Badee Al Oud Sublime</span>
+<span class="product-tag">Oud For Glory</span>
+<span class="product-tag">Honor And Glory</span>
+<span class="product-tag">Fakhar Black</span>
+<span class="product-tag">Fakhar Platin</span>
+<span class="product-tag">Fakhar Gold</span>
+<span class="product-tag">Opulent Musk</span>
+<span class="product-tag">Petra</span>
+</div>
+</section>
+<section class="brand-panel" data-brand="afnan">
+<h3>AFNAN</h3>
+<div class="product-list">
+<span class="product-tag">9PM Black</span>
+<span class="product-tag">9PM Night Out</span>
+<span class="product-tag">9PM Rebel</span>
+<span class="product-tag">9PM Elixir</span>
+<span class="product-tag">9AM Dive</span>
+<span class="product-tag">9AM Coral Pink</span>
+<span class="product-tag">Turathi Blue</span>
+</div>
+</section>
+<section class="brand-panel" data-brand="rasasi">
+<h3>RASASI</h3>
+<div class="product-list">
+<span class="product-tag">Hawas For Him</span>
+<span class="product-tag">Hawas Tropical</span>
+<span class="product-tag">Hawas Verde</span>
+<span class="product-tag">Hawas Black</span>
+<span class="product-tag">Hawas Elixir</span>
+</div>
+</section>
+<section class="brand-panel" data-brand="armaf">
+<h3>ARMAF</h3>
+<div class="product-list">
+<span class="product-tag">Club De Nuit Intense Man</span>
+<span class="product-tag">Club De Nuit Urban Man Elixir</span>
+<span class="product-tag">Club De Nuit Maleka</span>
+<span class="product-tag">Club De Nuit Untold</span>
+<span class="product-tag">Club De Nuit Women</span>
+<span class="product-tag">Odyssey Aqua</span>
+<span class="product-tag">Odyssey Homme Black</span>
+<span class="product-tag">Odyssey Homme White</span>
+<span class="product-tag">Odyssey Go Mango</span>
+<span class="product-tag">Odyssey Bahamas</span>
+<span class="product-tag">Odyssey Mega</span>
+<span class="product-tag">Odyssey Mandarín Sky</span>
+<span class="product-tag">Odyssey Candee</span>
+<span class="product-tag">Island Bliss</span>
+<span class="product-tag">Yun Yun</span>
+<span class="product-tag">Uniq Oud Forever</span>
+<span class="product-tag">Uniq Effects Of Uniq</span>
+</div>
+</section>
+<section class="brand-panel" data-brand="alharamain">
+<h3>AL HARAMAIN</h3>
+<div class="product-list">
+<span class="product-tag">Dubai Night</span>
+<span class="product-tag">Amber Gold Edition</span>
+<span class="product-tag">Aqua Dubai</span>
+</div>
+</section>
+<section class="brand-panel" data-brand="bharara">
+<h3>BHARARA</h3>
+<div class="product-list">
+<span class="product-tag">King Masc Bharara King</span>
+<span class="product-tag">King Masc Bharara King Parfum</span>
+</div>
+</section>
+<section class="brand-panel" data-brand="french-avenue">
+<h3>FRENCH AVENUE</h3>
+<div class="product-list">
+<span class="product-tag">Vulcan Feu</span>
+<span class="product-tag">Vulcan Bai</span>
+</div>
+</section>
+<section class="brand-panel" data-brand="maison-alhambra">
+<h3>MAISON ALHAMBRA</h3>
+<div class="product-list">
+<span class="product-tag">Sceptre Malachite</span>
+<span class="product-tag">Salvo Intense</span>
+<span class="product-tag">Salvo EDP</span>
+<span class="product-tag">Salvo Elixir</span>
+<span class="product-tag">Leonie</span>
+<span class="product-tag">Philos Pura</span>
+<span class="product-tag">Jean Lowe Noir</span>
+</div>
+</section>
+</div>
 </section>
 
 <section class="about" id="nosotros">
-
-<h2 class="section-title">
-¿Por qué elegir Yuszko & Co.?
-</h2>
-
-<p>
-
-Trabajamos con perfumes árabes originales de las marcas más reconocidas del mercado.
-
-Lattafa, Afnan, Armaf, Rasasi, Maison Alhambra y muchas más.
-
-Nuestro objetivo es acercarte fragancias de alta calidad, excelente rendimiento y precios competitivos.
-
-</p>
-
+<h2>Bienvenido a Yuszko_Co.perfumes</h2>
+<p>En Yuszko_Co.perfumes combinamos lujo, autenticidad y atención boutique. Nuestra selección de perfumes árabes originales es perfecta para clientes exigentes que buscan calidad, exclusividad y una experiencia de compra premium en Argentina.</p>
 </section>
 
-<footer>
-
-© 2026 Yuszko & Co.
-Todos los derechos reservados.
-
+<footer class="footer">
+© 2026 Yuszko_Co.perfumes • Perfumes árabes originales en Argentina
 </footer>
 
 <div class="cart" onclick="enviarWhatsapp()">
-🛒 Finalizar compra
+<span id="cart-count">0</span>
+Finalizar compra
 </div>
 
 <script>
+const carrito = [];
+const cartCount = document.getElementById('cart-count');
+const filterButtons = document.querySelectorAll('.filter-btn');
+const brandPanels = document.querySelectorAll('.brand-panel');
 
-let carrito=[];
+function actualizarContador(){
+cartCount.textContent = carrito.length;
+}
 
 function agregar(producto){
-
 carrito.push(producto);
-
-alert(producto + " agregado al carrito");
-
+actualizarContador();
+alert(producto + ' agregado al carrito.');
 }
 
 function enviarWhatsapp(){
-
 if(carrito.length===0){
-
-alert("Tu carrito está vacío");
-
+alert('Tu carrito está vacío');
 return;
-
 }
-
-let mensaje="Hola, vengo desde la web de Yuszko & Co.%0A%0AQuiero consultar por:%0A";
-
-carrito.forEach(item=>{
-
-mensaje+="• "+item+"%0A";
-
+let mensaje = 'Hola, vengo desde la tienda Yuszko_Co.perfumes.%0A%0AQuiero consultar por:%0A';
+carrito.forEach(item => {
+mensaje += '• ' + item + '%0A';
 });
-
-window.open(
-"https://wa.me/5492215230302?text="+mensaje,
-"_blank"
-);
-
+window.open('https://wa.me/5492215230302?text=' + mensaje, '_blank');
 }
 
+filterButtons.forEach(button => {
+button.addEventListener('click', () => {
+const filter = button.dataset.filter;
+filterButtons.forEach(btn => btn.classList.remove('active'));
+button.classList.add('active');
+brandPanels.forEach(panel => {
+if(filter === 'all' || panel.dataset.brand === filter){
+panel.classList.add('active');
+} else {
+panel.classList.remove('active');
+}
+});
+});
+});
 </script>
 
 </body>
